@@ -67,3 +67,4 @@ Collecting useful literatures, database, code for ship motion simulation, especi
 | 安川 宏纪   | Hironori Yasukawa  |      |
 |    |      |      |
 
+

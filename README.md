@@ -26,6 +26,7 @@ Collecting useful literatures, database, code for ship motion simulation, especi
 3. [FastBEM](http://yijunliu.com/Software/) -  Fast Multipole Boundary Element Method (FastBEM) Software for Education, Research and Further Development
 4. [Wave BEM 3D](http://user.math.uzh.ch/s0670016/wavebem3/)
 5. [Gmsh](http://www.gmsh.info/) - A three-dimensional finite element mesh generator with built-in pre- and post-processing facilities
+6. [ship-motion-prediction-toolkit](https://github.com/wyatt-Lii/ship-motion-prediction-toolkit) - NumPy-only baselines (AR, ridge, Kalman, GRU) for short-term heave/pitch/roll prediction, with synthetic wave motion, cross-sea-state evaluation and multi-horizon benchmarks. 
 
 
 ## Useful Websites
